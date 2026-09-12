@@ -407,7 +407,7 @@ Follow these instructions to clone and run Kisima AI on your local development m
 
 # 9. Deployment Overview
 
-Kisima AI is designed for containerized or PaaS cloud deployment:
+Kisima-AI is designed for containerized or PaaS cloud deployment:
 
 * **Frontend**: Can be built into static assets (`dist/`) and deployed to Vercel, Netlify, or AWS S3/CloudFront.
 * **Backend API**: Can be deployed to Render, Railway, or AWS App Runner using `uvicorn backend.api.main:app --host 0.0.0.0 --port $PORT`.
